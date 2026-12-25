@@ -19,7 +19,8 @@ const SITE = {
     linkedin: "https://www.linkedin.com/in/anik-mitra-8569a2175",
     orcid:    "https://orcid.org/0009-0007-7853-9558",
     scholar:  "",
-    github:   ""
+    github:   "",
+    quora:    "https://www.quora.com/profile/Anik-Mitra-7"
   },
 
   // Newest first.

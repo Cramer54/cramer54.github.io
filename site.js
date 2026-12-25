@@ -9,7 +9,7 @@ if (typeof SITE !== 'undefined') {
   $('name').textContent = S.name; $('role').textContent = S.role; $('intro').textContent = S.intro;
   if (S.photo) $('name').insertAdjacentHTML('beforebegin', `<img class="me" src="${esc(S.photo)}" alt="Photo of ${esc(S.name)}">`);
 
-  const web = [['LinkedIn', L.linkedin], ['Google Scholar', L.scholar], ['GitHub', L.github], ['ORCID', L.orcid]].filter(x => x[1]);
+  const web = [['LinkedIn', L.linkedin], ['Google Scholar', L.scholar], ['GitHub', L.github], ['ORCID', L.orcid], ['Quora', L.quora]].filter(x => x[1]);
   $('links').innerHTML = (L.resume ? `<a class="cv" href="${esc(L.resume)}">Resume (PDF)</a>` : '')
     + (L.email ? `<a href="mailto:${esc(L.email)}">Email</a>` : '') + all(web, ([n, u]) => `<a href="${esc(u)}">${n}</a>`);
   $('contactLine').innerHTML = [L.email && `<a href="mailto:${esc(L.email)}">${esc(L.email)}</a>`, ...web.map(([n, u]) => `<a href="${esc(u)}">${n}</a>`)].filter(Boolean).join(' &nbsp; ');
