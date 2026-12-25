@@ -19,7 +19,7 @@ const SITE = {
     linkedin: "https://www.linkedin.com/in/anik-mitra-8569a2175",
     orcid:    "https://orcid.org/0009-0007-7853-9558",
     scholar:  "",
-    github:   "",
+    github:   "https://github.com/Cramer54",
     quora:    "https://www.quora.com/profile/Anik-Mitra-7"
   },
 
@@ -55,6 +55,15 @@ const SITE = {
       image: "", caption: "",
       numbers: [],
       link: ""
+    }
+  ],
+
+  // Code that people can open. Leave the list empty, [], to hide the section.
+  software: [
+    {
+      title: "Formation flying with three drones",
+      text: "Three simulated PX4 quadrotors hold a triangle while following a moving leader, or fly as a flock around obstacles. Two known methods, consensus and Olfati-Saber flocking, written in Python with ROS 2 and Gazebo. Runs in Docker, with no NVIDIA graphics card needed.",
+      link: "https://github.com/Cramer54/px4-ros2-consensus-demo"
     }
   ],
 

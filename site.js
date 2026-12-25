@@ -24,6 +24,9 @@ if (typeof SITE !== 'undefined') {
     return `<article class="job${side ? '' : ' solo'}"><div><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p>${r.link ? `<p><a href="${esc(r.link)}">Read more</a></p>` : ''}</div>${side}</article>`;
   });
 
+  if ((S.software || []).length) $('softwareList').innerHTML = all(S.software, p => `<article class="job solo"><div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p>${p.link ? `<p><a href="${esc(p.link)}">See the code on GitHub</a></p>` : ''}</div></article>`);
+  else $('software').hidden = true;
+
   const me = esc(S.myNameInPapers), bold = a => me ? esc(a).split(me).join(`<b>${me}</b>`) : esc(a);
   $('paperList').innerHTML = all(S.publications, p => `<li><h3>${p.link ? `<a href="${esc(p.link)}">${esc(p.title)}</a>` : esc(p.title)}</h3><p>${bold(p.authors)}</p><p><i>${esc(p.venue)}</i>${p.year ? ', ' + esc(p.year) : ''}${p.status ? `<span class="tag">${esc(p.status)}</span>` : ''}</p></li>`);
   $('jobList').innerHTML = all(S.experience, j => `<div class="row"><b>${esc(j.when)}</b><div><h3>${esc(j.what)}</h3><p>${esc(j.where)}</p>${j.note ? `<p>${esc(j.note)}</p>` : ''}</div></div>`);
